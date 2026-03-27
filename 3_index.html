@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Háttérszín változtatása</title>
+</head>
+<body>
+
+    <button id="gomb" onclick="szinValtas()">Szín váltás</button>
+
+<script>
+    let szinek = ["red", "blue", "green", "yellow", "purple","orange","pink","cyan","brown","black","gray"];
+    let index = 0;
+    
+    function szinValtas() {
+    document.body.style.backgroundColor = szinek[index];
+    index++;
+
+    if (index >= szinek.length) {
+        index = 0;
+    }
+    }
+</script>
+
+<style>
+        #gomb{
+            display: block;
+            margin: auto;
+            margin-top:300px ;
+            width: 300px;
+            height: 300px;
+            font-size: 50pt;
+        }
+</style>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Szöveg megváltoztatása</title>
+</head>
+<body>
+    <p id="szoveg">Ez az eredeti szöveg.</p>
+<button id="gomb" onclick="valtoztat()">Szöveg csere</button>
+<script>
+function valtoztat() {
+    document.getElementById("szoveg").innerText = "A szöveg megváltozott!";
+}
+</script>
+<style>
+    body{
+        background-color: tomato;
+    }
+        #gomb{
+            display: block;
+            margin: auto;
+            margin-top:300px ;
+            width: 300px;
+            height: 300px;
+            font-size: 50pt;
+        }
+        #szoveg{
+            text-align: center;
+            font-size: 20pt;
+
+        }
+</style>
+</body>
+</html>
